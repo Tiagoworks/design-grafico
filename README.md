@@ -1,16 +1,16 @@
-# design-grafico-e-direcao-de-arte
+# design-grafico
 
-Skill Agent da suíte Tiagoworks para **design gráfico, direção de arte, identidade visual, tipografia, cor, pré-impressão, peças sociais e crítica visual** em PT-BR, entregando especificações mensuráveis (`px`, `mm`, `DPI`, `45 a 75 CPL` em corpo/texto corrido, contraste WCAG 2.1 + APCA `Lc`, `CMYK`) prontas para Canva, Figma, Adobe, gráfica ou direção de IA. Otimizada para economia de janela de contexto (carregamento progressivo).
+Skill da suíte Tiagoworks para **design gráfico, direção de arte, identidade visual, tipografia, cor, pré-impressão, peças sociais e crítica visual** em PT-BR, entregando especificações mensuráveis (`px`, `mm`, `DPI`, `45 a 75 CPL` em corpo/texto corrido, contraste WCAG 2.1 + APCA `Lc`, `CMYK`) prontas para Canva, Figma, Adobe, gráfica ou direção de IA.
 
-**Tipo:** Skill Agent (opera em etapas obrigatórias com gates de validação e carregamento progressivo de referências para economizar janela de contexto).
+**Compactação e otimização de contexto:** esta skill usa carregamento progressivo sob demanda, mantendo o `SKILL.md` enxuto e abrindo referências apenas quando necessário, sem encher a janela de contexto.
 
 ## Estrutura de arquivos
 
 Total: 20 arquivos (6 referências principais, 6 sub-referências, 3 templates, 1 script, SKILL.md, README.md, LICENSE e .gitignore).
 
 ```text
-design-grafico-e-direcao-de-arte/
-├── SKILL.md                                                   # Roteador, 3 velocidades e 5 etapas com gates
+design-grafico/
+├── SKILL.md                                                   # Roteador, 3 níveis e Agent Loop adaptativo
 ├── README.md                                                  # Visão geral, fronteiras e uso
 ├── LICENSE                                                    # Licença MIT e atribuições
 ├── .gitignore                                                 # Ignora cache Python e arquivos de sistema
@@ -36,11 +36,11 @@ design-grafico-e-direcao-de-arte/
     └── design_check.py                                        # Validador stdlib (WCAG 2.1 + APCA Lc, CMYK, escala, AR)
 ```
 
-## Velocidades e fronteiras
+## Níveis e fronteiras
 
-- **Velocidades:** 1) Peça Única; 2) Campanha Multi-formato (`4:5`, `3:4`, `1:1`, `9:16`, `16:9` e impresso); 3) Sistema de Marca (REO, Núcleo Fixo/Faixa Flexível, Brand Guidelines).
+- **Níveis:** 1) Direto (ajuste rápido, paleta, fontes, contraste ou auditoria pontual); 2) Peça Única (post, capa, thumbnail, pôster ou anúncio); 3) Sistema / Multi-etapa (carrossel multi-slide, campanha multi-formato, brandbook/identidade visual ou fechamento gráfico CMYK).
 - **Legibilidade tipográfica:** referência de `45 a 75 CPL (corpo/texto corrido)` para garantir conforto de leitura entre digital e impresso.
-- **Fora do escopo:** código web (`criar-sites-e-web-apps`), diagramas SVG (`diagramas-visuais-html-svg`), roteiros de vídeo curto (`roteiros-de-video-curto`), estratégia editorial/copy IG (`conteudo-instagram-carrosseis-stories`) e fotos hiper-realistas casuais (`realistic-image-mod`).
+- **Fora do escopo:** código web (`sites-e-apps`), diagramas SVG (`diagrama-svg`), roteiros de vídeo curto (`roteiro-curto`), estratégia editorial/copy IG (`insta-conteudo`) e fotos hiper-realistas casuais (`foto-real`).
 
 ## Validação via script
 
